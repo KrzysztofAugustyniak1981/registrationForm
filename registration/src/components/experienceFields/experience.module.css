@@ -1,0 +1,37 @@
+.addButton {
+  background-color: #19A974;
+  color: black;
+  border: none;
+  padding: 10px;
+  margin: 10px;
+  
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 10px;
+  margin: auto 10px;
+}
+
+.deleteButton {
+  background-color: #E53935;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin: 10px;
+  cursor: pointer;
+}
+.select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    border: none;
+    background-color: #374151;
+    color: white;
+}

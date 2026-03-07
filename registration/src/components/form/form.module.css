@@ -1,8 +1,19 @@
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: darkgreen;
+}
+
+h2 {
+    margin-top: 20px;
+    color: #EFA332;
+}
+
 .formContainer {
     max-width: 500px;
     margin: 40px auto;
     padding: 25px;
-    background-color: #222;
+    background-color: #222426;
     color: white;
     border-radius: 12px;
 }
@@ -14,6 +25,8 @@
     margin-bottom: 8px;
     border-radius: 6px;
     border: none;
+    background-color: #374151;
+    color: white;
 }
 
 .error {
@@ -25,10 +38,38 @@
 .button {
     width: 100%;
     padding: 12px;
-    background-color: #007bff;
-    color: white;
+    margin: 12px;
+    background-color: #0074EF;
+    color: black;
     border: none;
     border-radius: 8px;
     cursor: pointer;
 }
 
+.addButton {
+  background-color: #19A974;
+  color: black;
+  border: none;
+  padding: 10px;
+  margin: 10px;
+  
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.experienceRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 10px;
+  margin: auto 10px;
+}
+
+.deleteButton {
+  background-color: #E53935;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin: 10px;
+  cursor: pointer;
+}
