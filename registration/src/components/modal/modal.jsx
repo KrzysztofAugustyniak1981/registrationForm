@@ -55,13 +55,13 @@ export default function Modal({ data, onClose }) {
 
                 <br></br>
                 <div className={styles.right}>
-                <button
-                    className={styles.closeButton}
-                    onClick={onClose}
-                >
-                    Zamknij
-                </button>
-                    </div>
+                    <button
+                        className={styles.closeButton}
+                        onClick={onClose}
+                    >
+                        Zamknij
+                    </button>
+                </div>
             </div>
         </div>
     );

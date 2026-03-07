@@ -52,12 +52,12 @@ export const formSchema = z.object({
         }, "CV musi być w formacie JPG lub PNG i poniżej 5MB"),
 })
     .refine(
-  (data) => {
-    if (!data.hasExperience) return true;
-    return data.experience && data.experience.length > 0;
-  },
-  {
-    message: "Dodaj przynajmniej jedną technologię",
-    path: ["experience"],
-  }
-);
+        (data) => {
+            if (!data.hasExperience) return true;
+            return data.experience && data.experience.length > 0;
+        },
+        {
+            message: "Dodaj przynajmniej jedną technologię",
+            path: ["experience"],
+        }
+    );

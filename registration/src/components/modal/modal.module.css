@@ -1,7 +1,7 @@
 .overlay {
     position: fixed;
     inset: 0;
-    background-color: rgba(0,0,0,0.7);
+    background-color: rgba(0, 0, 0, 0.7);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -24,26 +24,31 @@
 
     cursor: pointer;
 }
+
 .cvImage {
-  width: 120px;
-  margin-top: 10px;
-  border: 3px solid #ddd;
-  padding: 4px;
-  background: white;
+    width: 120px;
+    margin-top: 10px;
+    border: 3px solid #ddd;
+    padding: 4px;
+    background: white;
 }
+
 .title {
     text-align: center;
     margin-bottom: 20px;
     color: green;
 }
+
 li {
-  margin-bottom: 8px;
+    margin-bottom: 8px;
 }
+
 .center {
-  display: flex;
-  justify-content: center;
+    display: flex;
+    justify-content: center;
 }
+
 .right {
-  display: flex;
-  justify-content: flex-end;
+    display: flex;
+    justify-content: flex-end;
 }
