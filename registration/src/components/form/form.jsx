@@ -1,11 +1,10 @@
-import React, { useEffect } from "react";
-import { useForm, useFieldArray } from "react-hook-form";
+import { useState } from "react";
+import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { formSchema } from "../../schemas/formSchema";
 import ExperienceFields from "../experienceFields/experienceFields";
-import styles from "./form.module.css";
 import Modal from "../modal/modal";
-import { useState } from "react";
+import styles from "./form.module.css";
 
 export default function Form() {
 
@@ -31,7 +30,6 @@ export default function Form() {
     });
 
     const hasExperience = watch("hasExperience");
-    const watchedExperience = watch("experience") || [];
     const [modalData, setModalData] = useState(null);
 
     const onSubmit = (data) => {
@@ -167,11 +165,11 @@ export default function Form() {
                     Wyślij zgłoszenie
                 </button>
 
-                <Modal
-                    data={modalData}
-                    onClose={() => setModalData(null)}
-                />
             </form>
+            <Modal
+                data={modalData}
+                onClose={() => setModalData(null)}
+            />
         </>
     );
 }

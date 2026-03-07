@@ -43,22 +43,25 @@ export default function Modal({ data, onClose }) {
 
                 {cvPreview && (
                     <>
-                <h2>Curriculum vitae:</h2>
-                <img src={cvPreview}
-                     alt="Podgląd CV"
-                     className={styles.cvImage}                
-                     />
+                        <h2>Curriculum vitae:</h2>
+                        <div className={styles.center}>
+                            <img src={cvPreview}
+                                alt="Podgląd CV"
+                                className={styles.cvImage}
+                            />
+                        </div>
                     </>
                 )}
 
                 <br></br>
+                <div className={styles.right}>
                 <button
                     className={styles.closeButton}
                     onClick={onClose}
                 >
                     Zamknij
                 </button>
-
+                    </div>
             </div>
         </div>
     );
