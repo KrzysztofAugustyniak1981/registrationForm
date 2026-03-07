@@ -1,0 +1,54 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    background-color: #222426;
+    padding: 30px;
+    border-radius: 12px;
+    color: white;
+    width: 420px;
+}
+
+.closeButton {
+    margin-top: 20px;
+    padding: 10px;
+    background: #0074ef;
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+.cvImage {
+    width: 120px;
+    margin-top: 10px;
+    border: 3px solid #ddd;
+    padding: 4px;
+    background: white;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: green;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+.right {
+    display: flex;
+    justify-content: flex-end;
+}
